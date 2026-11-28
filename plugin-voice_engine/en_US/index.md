@@ -32,7 +32,9 @@ equipment "API key" field). Keys never leave the box.
 1. **Plugins → Plugin management → Voice Engine**: enable the plugin, enter the keys of the providers you use, save,
    then click "Test" next to each key.
 2. **Plugins → Multimedia → Voice Engine → Add**: name the profile, choose the provider, the model and the voice (the
-   "Load voices" button lists the voices of your account), then save.
+   "Load voices" button lists the voices of your account), then save. If AI Assistant's voice is already set up, the
+   **From AI Assistant** tile creates the profiles that copy its settings (Voice tab): a profile that already does the
+   same thing is not created again, and AI Assistant is not changed.
 3. **Test**: listen to the profile directly in the browser, and try listening with a round trip (the sentence is spoken
    by a voice, then transcribed).
 
@@ -64,9 +66,13 @@ Voice commands only exist when "This profile speaks" is checked, listening comma
 - **Speaker of another machine (SSH)**: the sound is copied to the machine (Raspberry Pi, PC…) then played by the
   profile's playback command (`mpg123 -q #file#` by default). Password or key login; the machine's fingerprint is
   recorded on first connection, and a machine whose fingerprint changes is refused.
+- **AIA Voice device** (when the AI Assistant plugin is installed and a phone or tablet is paired in it): the text is
+  announced by the chosen device, by all devices or by those of a room. The device reads it with its own voice (the
+  one set in AI Assistant), not with the profile's voice. **Urgent**: read even in night mode. This output reads
+  text: "Play sound" does not use it.
 
 In a scenario, the **Title** field of "Say" or "Play sound" can pick another output than the profile's: `none`,
-`local`, `cmd` or `ssh`.
+`local`, `cmd`, `ssh` or `aia`.
 
 ## AI rephrasing
 

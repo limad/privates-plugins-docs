@@ -16,6 +16,11 @@ pluginId: voice_engine
   aussi pour Mistral ; case **Reformuler avec l'IA** (texte réécrit pour l'oral par ai_proxy) ; bouton **Cloner** pour
   créer une voix à partir d'un enregistrement (ElevenLabs, Cartesia, Mistral).
 - **Amélioration** : les tableaux et les puces sont mieux lus à voix haute.
+- **Nouveauté** : nouvelle sortie **Appareil AIA Voix** : « Dire » fait annoncer le texte par un téléphone ou une
+  tablette appairé dans AI Assistant. AI Assistant peut aussi utiliser les profils de Voice Engine pour sa voix et son
+  écoute.
+- **Nouveauté** : tuile **Depuis AI Assistant** pour créer en un clic les profils de voix et d'écoute qui reprennent
+  les réglages d'AI Assistant.
 
 ### 27/11/2026
 

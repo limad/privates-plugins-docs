@@ -32,7 +32,9 @@ propre clé (champ « Clé API » de l'équipement). Les clés ne quittent pas l
 1. **Plugins → Gestion des plugins → Voice Engine** : activez le plugin, saisissez les clés des fournisseurs que vous
    utilisez, enregistrez, puis cliquez sur « Tester » à côté de chaque clé.
 2. **Plugins → Multimédia → Voice Engine → Ajouter** : nommez le profil, choisissez le fournisseur, le modèle et la voix
-   (le bouton « Charger les voix » liste celles de votre compte), puis enregistrez.
+   (le bouton « Charger les voix » liste celles de votre compte), puis enregistrez. Si la voix d'AI Assistant est déjà
+   réglée, la tuile **Depuis AI Assistant** crée les profils qui reprennent ses réglages (onglet Vocal) : un profil qui
+   fait déjà la même chose n'est pas recréé, et AI Assistant n'est pas modifié.
 3. **Tester** : écoutez le profil directement dans le navigateur, et essayez l'écoute par un aller-retour (la phrase
    est lue par une voix, puis transcrite).
 
@@ -64,9 +66,13 @@ Les commandes de voix n'existent que si « Ce profil parle » est coché, celles
 - **Haut-parleur d'une autre machine (SSH)** : le son est copié sur la machine (Raspberry Pi, PC…) puis joué par la
   commande de lecture du profil (`mpg123 -q #file#` par défaut). Connexion par mot de passe ou par clé ; l'empreinte
   de la machine est notée à la première connexion, et une machine qui change d'empreinte est refusée.
+- **Appareil AIA Voix** (si le plugin AI Assistant est installé et qu'un téléphone ou une tablette y est appairé) :
+  le texte est annoncé par l'appareil choisi, par tous les appareils ou par ceux d'une pièce. L'appareil le lit avec
+  sa propre voix (celle réglée dans AI Assistant), pas avec la voix du profil. **Urgent** : lu même en mode nuit.
+  Cette sortie lit un texte : « Lire un son » ne l'utilise pas.
 
 Dans un scénario, le champ **Titre** de « Dire » ou « Lire un son » peut choisir une autre sortie que celle du profil :
-`none`, `local`, `cmd` ou `ssh`.
+`none`, `local`, `cmd`, `ssh` ou `aia`.
 
 ## Reformulation par l'IA
 
