@@ -44,7 +44,7 @@ equipment "API key" field). Keys never leave the box.
 |---|---|
 | **Say** | Speaks the message on the profile output (see below). |
 | **Create file** | Makes the sound without playing it. "Last file" gives its path on the box, "Last URL" an address for another device. |
-| **Play sound** | Plays an existing audio file (path in the Jeedom folder or in /tmp) or a URL. |
+| **Play sound** | Plays an existing audio file (path in the Jeedom folder or in /tmp) or a URL (the accepted machines can be limited in the plugin configuration). |
 | **Transcribe** | Transcribes an audio file (path in the message); the text goes to "Last transcript". |
 | Last text spoken, Last file, Last URL | Result of the last sound. |
 | Characters today | Characters synthesized today with this profile (sounds already in the cache do not count). |
@@ -65,7 +65,8 @@ Voice commands only exist when "This profile speaks" is checked, listening comma
   made (playback starts sooner); untick it if a player needs a complete file.
 - **Speaker of another machine (SSH)**: the sound is copied to the machine (Raspberry Pi, PC…) then played by the
   profile's playback command (`mpg123 -q #file#` by default). Password or key login; the machine's fingerprint is
-  recorded on first connection, and a machine whose fingerprint changes is refused.
+  recorded on first connection, and a machine whose fingerprint changes is refused. Requires the **ssh2** PHP
+  extension on the box (`php-ssh2` package); without it, this output returns a clear message.
 - **AIA Voice device** (when the AI Assistant plugin is installed and a phone or tablet is paired in it): the text is
   announced by the chosen device, by all devices or by those of a room. The device reads it with its own voice (the
   one set in AI Assistant), not with the profile's voice. **Urgent**: read even in night mode. This output reads
@@ -91,9 +92,16 @@ provider.
 
 ## Links to sounds
 
-Sounds are served through a **signed**, **time-limited URL** (one hour by default): a Chromecast or a satellite can
+Sounds are served through a **signed**, **time-limited URL** (one hour by default, seven days at most): a Chromecast or a satellite can
 play it without a Jeedom account, but nobody can guess the address of another sound. The address given to devices is
 the Jeedom internal access (configurable: external access).
+
+## Outgoing connections
+
+Besides the providers chosen in your profiles, Voice Engine connects to:
+- **GitHub**, on install and update: download of the "iso" widget pack used by the commands;
+- **Microsoft** (`speech.platform.bing.com`), only for "Load voices" on a 9router profile when 9router does not give its
+  list of Edge voices.
 
 ## Jeedom TTS engine
 
