@@ -68,17 +68,17 @@ pluginId: limad44
 </div>
 
 <div class="plugin-card">
-	<a class="plugin-card__header" href="{{site.baseurl}}/plugin-voice_engine/{{page.lang}}">
-	<img src="{{site.baseurl}}/plugin-voice_engine/images/voice_engine_icon.png" alt="voice_engine">
+	<a class="plugin-card__header" href="{{site.baseurl}}/plugin-voiceengine/{{page.lang}}">
+	<img src="{{site.baseurl}}/plugin-voiceengine/images/voiceengine_icon.png" alt="voiceengine">
 	<div>
 		<h2 class="plugin-card__name">Voice Engine</h2>
-		<span class="plugin-card__id">voice_engine</span>
+		<span class="plugin-card__id">voiceengine</span>
 	</div>
 	</a>
 	<p class="plugin-card__desc">Voice and listening engine for the box: one profile per voice (9router, ai_proxy, OpenAI, ElevenLabs, Mistral Voxtral, Gemini, Cartesia, Google Translate), playback on the box or another device, Jeedom TTS engine.</p>
 	<div class="plugin-card__links">
-	<a href="{{site.baseurl}}/plugin-voice_engine/{{page.lang}}">Documentation</a>
-	<a href="{{site.baseurl}}/plugin-voice_engine/{{page.lang}}/changelog">Changelog</a>
+	<a href="{{site.baseurl}}/plugin-voiceengine/{{page.lang}}">Documentation</a>
+	<a href="{{site.baseurl}}/plugin-voiceengine/{{page.lang}}/changelog">Changelog</a>
 	</div>
 </div>
 

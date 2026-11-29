@@ -2,12 +2,19 @@
 layout: default
 title: Voice Engine — Changelog
 lang: fr_FR
-pluginId: voice_engine
+pluginId: voiceengine
 ---
 
 # Changelog Voice Engine
 
 ## Version en cours de développement
+
+### 29/11/2026
+
+- **Changement** : l'identifiant technique du plugin devient `voiceengine` (sans « _ », règle du Market Jeedom). Les
+  profils, commandes et réglages d'une version précédente sont repris automatiquement ; seuls les scénarios ou scripts
+  qui appelaient le plugin par son ancien nom sont à adapter.
+- **Amélioration** : nouvelle icône.
 
 ### 28/11/2026
 

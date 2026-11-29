@@ -2,7 +2,7 @@
 layout: default
 title: Voice Engine — Voix et écoute de la box (TTS, STT)
 lang: fr_FR
-pluginId: voice_engine
+pluginId: voiceengine
 ---
 
 # Voice Engine
