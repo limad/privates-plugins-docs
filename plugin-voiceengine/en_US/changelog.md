@@ -2,12 +2,19 @@
 layout: default
 title: Voice Engine — Changelog
 lang: en_US
-pluginId: voice_engine
+pluginId: voiceengine
 ---
 
 # Voice Engine changelog
 
 ## Version in development
+
+### 29/11/2026
+
+- **Change**: the plugin's technical id becomes `voiceengine` (no "_", a Jeedom Market rule). Profiles, commands and
+  settings from an earlier version are carried over automatically; only scenarios or scripts that called the plugin
+  by its old name need updating.
+- **Improvement**: new icon.
 
 ### 28/11/2026
 
