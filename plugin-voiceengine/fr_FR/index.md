@@ -44,7 +44,7 @@ propre clé (champ « Clé API » de l'équipement). Les clés ne quittent pas l
 |---|---|
 | **Dire** | Lit le message sur la sortie du profil (voir plus bas). |
 | **Créer le fichier** | Fabrique le son sans le jouer. « Dernier fichier » donne son chemin sur la box, « Dernière URL » une adresse pour un autre appareil. |
-| **Lire un son** | Joue un fichier audio existant (chemin dans le dossier de Jeedom ou dans /tmp) ou une URL (les machines acceptées peuvent être limitées dans la configuration du plugin). |
+| **Lire un son** | Joue un fichier audio existant (chemin dans le dossier de Jeedom ou dans /tmp) ou une URL (les machines acceptées peuvent être limitées dans la configuration du plugin). Sur le haut-parleur de la box, le son de l'URL est d'abord téléchargé (25 Mo au plus) ; une adresse qui redirige ailleurs est refusée : donnez l'adresse finale du son. |
 | **Transcrire** | Transcrit un fichier audio (chemin dans le message) ; le texte arrive dans « Dernière transcription ». |
 | Dernier texte lu, Dernier fichier, Dernière URL | Résultat du dernier son. |
 | Caractères du jour | Caractères synthétisés aujourd'hui avec ce profil (les sons déjà en cache ne comptent pas). |
@@ -60,11 +60,11 @@ Les commandes de voix n'existent que si « Ce profil parle » est coché, celles
   choisit dans la configuration du plugin. **Phrase par phrase** (coché par défaut) : un long texte commence à être lu
   dès que sa première phrase est prête, les suivantes sont fabriquées pendant la lecture.
 - **Commande Jeedom** : le son est envoyé à une commande action d'un autre plugin (Chromecast, Sonos, satellite
-  vocal, navigateur kiosque…). Le « Contenu envoyé » accepte `#url#` (adresse du son), `#text#` (texte lu) et
+  vocal, navigateur kiosque, commande **Annoncer** d'un écran homeDash…). Le « Contenu envoyé » accepte `#url#` (adresse du son), `#text#` (texte lu) et
   `#file#` (chemin local). **Son au fil de l'eau** : la commande reçoit tout de suite une adresse dont le son arrive
   pendant sa fabrication (la lecture commence plus tôt) ; à décocher si un lecteur exige un fichier complet.
 - **Haut-parleur d'une autre machine (SSH)** : le son est copié sur la machine (Raspberry Pi, PC…) puis joué par la
-  commande de lecture du profil (`mpg123 -q #file#` par défaut). Connexion par mot de passe ou par clé ; l'empreinte
+  commande de lecture du profil (`mpg123 -q #file#` par défaut). Connexion par mot de passe ou par clé (avec une clé, le champ mot de passe est sa phrase de passe et n'est jamais envoyé à la machine) ; l'empreinte
   de la machine est notée à la première connexion, et une machine qui change d'empreinte est refusée. Demande
   l'extension PHP **ssh2** sur la box (paquet `php-ssh2`) ; sans elle, cette sortie renvoie un message clair.
 - **Appareil AIA Voix** (si le plugin AI Assistant est installé et qu'un téléphone ou une tablette y est appairé) :

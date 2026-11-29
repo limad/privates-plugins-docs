@@ -15,6 +15,13 @@ pluginId: voiceengine
   profils, commandes et réglages d'une version précédente sont repris automatiquement ; seuls les scénarios ou scripts
   qui appelaient le plugin par son ancien nom sont à adapter.
 - **Amélioration** : nouvelle icône.
+- **Sécurité** : « Lire un son » sur le haut-parleur de la box télécharge d'abord le son et refuse les adresses qui
+  redirigent ailleurs (elles contournaient la liste des adresses autorisées) ; avec une clé SSH, la phrase de passe
+  n'est plus jamais envoyée à la machine distante ; messages d'erreur toujours affichés comme du texte.
+- **Corrections** : une voix au fil de l'eau passe au profil de secours quand le plafond du jour est atteint (au lieu
+  d'une erreur), et un 2e lecteur reçoit bien ce son ; un texte mal encodé n'est plus confondu avec un autre dans le
+  cache ; un enregistrement WAV à l'en-tête faux ne bloque plus l'écoute Wyoming ; un serveur qui envoie sans fin est
+  coupé ; « Lire un son » garde le vrai format des fichiers m4a, opus, webm et aac.
 
 ### 28/11/2026
 
