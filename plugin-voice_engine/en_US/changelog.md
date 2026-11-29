@@ -16,6 +16,15 @@ pluginId: voice_engine
   AI** box (text rewritten for speech by ai_proxy); **Clone** button to create a voice from a recording (ElevenLabs,
   Cartesia, Mistral).
 - **Improvement**: tables and bullet points are read aloud better.
+- **New feature**: new **AIA Voice device** output: "Say" has the text announced by a phone or tablet paired in AI
+  Assistant. AI Assistant can also use Voice Engine profiles for its voice and listening.
+- **Security**: the spoken text and error messages can no longer contain HTML (it was displayed as is in widgets);
+  sound links valid for seven days at most; "Play sound" can be limited to some machines (plugin configuration); the
+  diagnostic sent to the forum no longer contains the box address.
+- **Fixes**: emptying the cache no longer cuts a sound being streamed; the daily character limit is respected even
+  when several voices are made at the same time; a voice server that answers endlessly no longer blocks the box.
+- **New feature**: **From AI Assistant** tile to create, in one click, the voice and listening profiles that copy AI
+  Assistant's settings.
 
 ### 27/11/2026
 

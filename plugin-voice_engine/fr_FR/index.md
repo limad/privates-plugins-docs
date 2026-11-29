@@ -32,7 +32,9 @@ propre clé (champ « Clé API » de l'équipement). Les clés ne quittent pas l
 1. **Plugins → Gestion des plugins → Voice Engine** : activez le plugin, saisissez les clés des fournisseurs que vous
    utilisez, enregistrez, puis cliquez sur « Tester » à côté de chaque clé.
 2. **Plugins → Multimédia → Voice Engine → Ajouter** : nommez le profil, choisissez le fournisseur, le modèle et la voix
-   (le bouton « Charger les voix » liste celles de votre compte), puis enregistrez.
+   (le bouton « Charger les voix » liste celles de votre compte), puis enregistrez. Si la voix d'AI Assistant est déjà
+   réglée, la tuile **Depuis AI Assistant** crée les profils qui reprennent ses réglages (onglet Vocal) : un profil qui
+   fait déjà la même chose n'est pas recréé, et AI Assistant n'est pas modifié.
 3. **Tester** : écoutez le profil directement dans le navigateur, et essayez l'écoute par un aller-retour (la phrase
    est lue par une voix, puis transcrite).
 
@@ -42,7 +44,7 @@ propre clé (champ « Clé API » de l'équipement). Les clés ne quittent pas l
 |---|---|
 | **Dire** | Lit le message sur la sortie du profil (voir plus bas). |
 | **Créer le fichier** | Fabrique le son sans le jouer. « Dernier fichier » donne son chemin sur la box, « Dernière URL » une adresse pour un autre appareil. |
-| **Lire un son** | Joue un fichier audio existant (chemin dans le dossier de Jeedom ou dans /tmp) ou une URL. |
+| **Lire un son** | Joue un fichier audio existant (chemin dans le dossier de Jeedom ou dans /tmp) ou une URL (les machines acceptées peuvent être limitées dans la configuration du plugin). |
 | **Transcrire** | Transcrit un fichier audio (chemin dans le message) ; le texte arrive dans « Dernière transcription ». |
 | Dernier texte lu, Dernier fichier, Dernière URL | Résultat du dernier son. |
 | Caractères du jour | Caractères synthétisés aujourd'hui avec ce profil (les sons déjà en cache ne comptent pas). |
@@ -63,10 +65,15 @@ Les commandes de voix n'existent que si « Ce profil parle » est coché, celles
   pendant sa fabrication (la lecture commence plus tôt) ; à décocher si un lecteur exige un fichier complet.
 - **Haut-parleur d'une autre machine (SSH)** : le son est copié sur la machine (Raspberry Pi, PC…) puis joué par la
   commande de lecture du profil (`mpg123 -q #file#` par défaut). Connexion par mot de passe ou par clé ; l'empreinte
-  de la machine est notée à la première connexion, et une machine qui change d'empreinte est refusée.
+  de la machine est notée à la première connexion, et une machine qui change d'empreinte est refusée. Demande
+  l'extension PHP **ssh2** sur la box (paquet `php-ssh2`) ; sans elle, cette sortie renvoie un message clair.
+- **Appareil AIA Voix** (si le plugin AI Assistant est installé et qu'un téléphone ou une tablette y est appairé) :
+  le texte est annoncé par l'appareil choisi, par tous les appareils ou par ceux d'une pièce. L'appareil le lit avec
+  sa propre voix (celle réglée dans AI Assistant), pas avec la voix du profil. **Urgent** : lu même en mode nuit.
+  Cette sortie lit un texte : « Lire un son » ne l'utilise pas.
 
 Dans un scénario, le champ **Titre** de « Dire » ou « Lire un son » peut choisir une autre sortie que celle du profil :
-`none`, `local`, `cmd` ou `ssh`.
+`none`, `local`, `cmd`, `ssh` ou `aia`.
 
 ## Reformulation par l'IA
 
@@ -85,9 +92,16 @@ donné son accord. Le clonage peut demander une offre payante chez le fournisseu
 
 ## Liens vers les sons
 
-Les sons sont servis par une **URL signée** et **limitée dans le temps** (une heure par défaut) : un Chromecast ou un
+Les sons sont servis par une **URL signée** et **limitée dans le temps** (une heure par défaut, sept jours au plus) : un Chromecast ou un
 satellite peut la lire sans compte Jeedom, mais personne ne peut deviner l'adresse d'un autre son. L'adresse donnée aux
 appareils est l'accès interne de Jeedom (réglable : accès externe).
+
+## Connexions vers l'extérieur
+
+En plus des fournisseurs choisis dans vos profils, Voice Engine se connecte à :
+- **GitHub**, à l'installation et à la mise à jour : téléchargement du pack de widgets « iso » utilisé par les commandes ;
+- **Microsoft** (`speech.platform.bing.com`), seulement pour « Charger les voix » d'un profil 9router quand 9router ne
+  donne pas sa liste de voix Edge.
 
 ## Moteur TTS de Jeedom
 

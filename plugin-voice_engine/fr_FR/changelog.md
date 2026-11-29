@@ -16,6 +16,17 @@ pluginId: voice_engine
   aussi pour Mistral ; case **Reformuler avec l'IA** (texte réécrit pour l'oral par ai_proxy) ; bouton **Cloner** pour
   créer une voix à partir d'un enregistrement (ElevenLabs, Cartesia, Mistral).
 - **Amélioration** : les tableaux et les puces sont mieux lus à voix haute.
+- **Nouveauté** : nouvelle sortie **Appareil AIA Voix** : « Dire » fait annoncer le texte par un téléphone ou une
+  tablette appairé dans AI Assistant. AI Assistant peut aussi utiliser les profils de Voice Engine pour sa voix et son
+  écoute.
+- **Sécurité** : le texte lu et les messages d'erreur ne peuvent plus contenir de HTML (il s'affichait tel quel dans les
+  widgets) ; liens vers les sons valables sept jours au plus ; « Lire un son » peut être limité à certaines machines
+  (configuration du plugin) ; le diagnostic envoyé au forum ne contient plus l'adresse de la box.
+- **Corrections** : vider le cache ne coupe plus un son en cours de lecture au fil de l'eau ; le plafond de caractères
+  par jour est respecté même quand plusieurs voix sont fabriquées en même temps ; un serveur vocal qui répond sans fin
+  ne bloque plus la box.
+- **Nouveauté** : tuile **Depuis AI Assistant** pour créer en un clic les profils de voix et d'écoute qui reprennent
+  les réglages d'AI Assistant.
 
 ### 27/11/2026
 
