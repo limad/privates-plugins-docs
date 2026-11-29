@@ -15,6 +15,13 @@ pluginId: voiceengine
   settings from an earlier version are carried over automatically; only scenarios or scripts that called the plugin
   by its old name need updating.
 - **Improvement**: new icon.
+- **Security**: "Play sound" on the box speaker now downloads the sound first and refuses addresses that redirect
+  elsewhere (they bypassed the allowed addresses list); with an SSH key, the passphrase is never sent to the remote
+  machine; error messages are always shown as plain text.
+- **Fixes**: a streamed voice switches to the fallback profile when the daily limit is reached (instead of an
+  error), and a second player gets that sound too; badly encoded text is no longer mixed up with another in the
+  cache; a WAV recording with a wrong header no longer blocks Wyoming listening; a server that sends endlessly is cut
+  off; "Play sound" keeps the real format of m4a, opus, webm and aac files.
 
 ### 28/11/2026
 

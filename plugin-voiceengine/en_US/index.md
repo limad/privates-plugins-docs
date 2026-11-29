@@ -44,7 +44,7 @@ equipment "API key" field). Keys never leave the box.
 |---|---|
 | **Say** | Speaks the message on the profile output (see below). |
 | **Create file** | Makes the sound without playing it. "Last file" gives its path on the box, "Last URL" an address for another device. |
-| **Play sound** | Plays an existing audio file (path in the Jeedom folder or in /tmp) or a URL (the accepted machines can be limited in the plugin configuration). |
+| **Play sound** | Plays an existing audio file (path in the Jeedom folder or in /tmp) or a URL (the accepted machines can be limited in the plugin configuration). On the box speaker, the URL's sound is downloaded first (25 MB max); an address that redirects elsewhere is refused: give the final address of the sound. |
 | **Transcribe** | Transcribes an audio file (path in the message); the text goes to "Last transcript". |
 | Last text spoken, Last file, Last URL | Result of the last sound. |
 | Characters today | Characters synthesized today with this profile (sounds already in the cache do not count). |
@@ -60,11 +60,11 @@ Voice commands only exist when "This profile speaks" is checked, listening comma
   the plugin configuration. **Sentence by sentence** (ticked by default): a long text starts playing as soon as its
   first sentence is ready, the next ones are made during playback.
 - **Jeedom command**: the sound is sent to an action command of another plugin (Chromecast, Sonos, voice satellite,
-  kiosk browser…). The "Content sent" field accepts `#url#` (sound address), `#text#` (spoken text) and `#file#`
+  kiosk browser, **Announce** command of a homeDash screen…). The "Content sent" field accepts `#url#` (sound address), `#text#` (spoken text) and `#file#`
   (local path). **Streamed sound**: the command immediately receives an address whose sound arrives while it is being
   made (playback starts sooner); untick it if a player needs a complete file.
 - **Speaker of another machine (SSH)**: the sound is copied to the machine (Raspberry Pi, PC…) then played by the
-  profile's playback command (`mpg123 -q #file#` by default). Password or key login; the machine's fingerprint is
+  profile's playback command (`mpg123 -q #file#` by default). Password or key login (with a key, the password field is its passphrase and is never sent to the machine); the machine's fingerprint is
   recorded on first connection, and a machine whose fingerprint changes is refused. Requires the **ssh2** PHP
   extension on the box (`php-ssh2` package); without it, this output returns a clear message.
 - **AIA Voice device** (when the AI Assistant plugin is installed and a phone or tablet is paired in it): the text is
