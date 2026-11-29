@@ -10,6 +10,8 @@ pluginId: voice_satellite
 ## Version in development
 
 - **Speech and listening through Voice Engine**: choose a Voice Engine speech profile and listening profile, for all satellites or for each one (one voice per room). With no profile chosen, nothing changes: AI Assistant's voice settings are still used.
+- **Fix**: after a voice change, a sentence already spoken ("For how long?", a repeated announcement) uses the new voice right away.
+- **Fix**: a deleted or disabled Voice Engine profile no longer leaves the satellite silent: the next profile is used (the plugin's, then the default voice).
 
 ## 0.4.0 (2026-11-25)
 
