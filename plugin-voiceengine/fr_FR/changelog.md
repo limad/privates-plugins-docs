@@ -22,6 +22,12 @@ pluginId: voiceengine
   d'une erreur), et un 2e lecteur reçoit bien ce son ; un texte mal encodé n'est plus confondu avec un autre dans le
   cache ; un enregistrement WAV à l'en-tête faux ne bloque plus l'écoute Wyoming ; un serveur qui envoie sans fin est
   coupé ; « Lire un son » garde le vrai format des fichiers m4a, opus, webm et aac.
+- **Amélioration** : l'écoute ignore mieux les mots inventés sur un bruit ou un silence (« you », « Спасибо. », un texte
+  dans un autre alphabet que la langue attendue) : un carillon avant une question ne s'ajoute plus au message dicté.
+- **Amélioration** : le préréglage 9router propose aussi l'écoute (`groq/whisper-large-v3-turbo`) : 9router la relaie à
+  Groq, qu'il faut avoir connecté dans le dashboard 9router (*Media Providers* → *Speech To Text*).
+- **Amélioration** : la voix au fil de l'eau d'un profil compatible OpenAI (9router, Edge…) démarre plus vite sur un
+  long texte : premier son en 0,3–0,45 s au lieu de 2,4 s pour 1 500 caractères (texte envoyé par groupes de phrases).
 
 ### 28/11/2026
 
