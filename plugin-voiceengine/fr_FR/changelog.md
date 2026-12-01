@@ -9,6 +9,17 @@ pluginId: voiceengine
 
 ## Version en cours de développement
 
+### 01/12/2026
+
+- **Corrections** : deux lecteurs qui ouvrent en même temps la même voix au fil de l'eau ne la font plus fabriquer (et
+  compter) deux fois ; choisir le préréglage ai_proxy ne bloque plus l'enregistrement du profil ; un profil Groq
+  (écoute seule) ne se croit plus capable de parler ; « Active les sous-titres » ou « Bye bye » ne sont plus effacés
+  de l'écoute ; une transcription mal encodée n'est plus perdue ; le plafond de 5 000 caractères s'applique aussi à
+  « Dire » phrase par phrase sur la box.
+- **Sécurité** : la clé d'ai_proxy, de 9router ou d'OpenAI n'est plus envoyée à une autre adresse saisie dans le
+  profil ; voix au fil de l'eau d'un serveur compatible OpenAI bornée en taille et en durée, sans nouvel essai sur un
+  refus ; flux coupé dès qu'une réponse est invalide ; son copié par SSH lisible par le seul compte distant.
+
 ### 29/11/2026
 
 - **Changement** : l'identifiant technique du plugin devient `voiceengine` (sans « _ », règle du Market Jeedom). Les
