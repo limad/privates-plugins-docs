@@ -22,6 +22,12 @@ pluginId: voiceengine
   error), and a second player gets that sound too; badly encoded text is no longer mixed up with another in the
   cache; a WAV recording with a wrong header no longer blocks Wyoming listening; a server that sends endlessly is cut
   off; "Play sound" keeps the real format of m4a, opus, webm and aac files.
+- **Improvement**: listening better ignores words made up on a noise or silence ("you", "Спасибо.", text in
+  another alphabet than the expected language): a chime before a question no longer ends up in the dictated message.
+- **Improvement**: the 9router preset also offers listening (`groq/whisper-large-v3-turbo`): 9router relays it to
+  Groq, which must be connected in the 9router dashboard (*Media Providers* → *Speech To Text*).
+- **Improvement**: streamed voice from an OpenAI-compatible profile (9router, Edge…) starts faster on a long text:
+  first sound in 0.3–0.45 s instead of 2.4 s for 1,500 characters (text sent in groups of sentences).
 
 ### 28/11/2026
 
