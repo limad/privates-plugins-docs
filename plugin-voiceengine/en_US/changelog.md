@@ -9,6 +9,16 @@ pluginId: voiceengine
 
 ## Version in development
 
+### 01/12/2026
+
+- **Fixes**: two players opening the same streamed voice at once no longer make it (and count it) twice; choosing the
+  ai_proxy preset no longer blocks saving the profile; a Groq profile (listening only) no longer thinks it can speak;
+  "Turn on the subtitles" or "Bye bye" are no longer erased from listening; a badly encoded transcript is no longer
+  lost; the 5,000-character limit also applies to sentence-by-sentence "Say" on the box.
+- **Security**: the ai_proxy, 9router or OpenAI key is no longer sent to another address typed in the profile; a
+  streamed voice from an OpenAI-compatible server is capped in size and time, with no retry after a refusal; a stream
+  is cut as soon as a response is invalid; a sound copied over SSH is readable by the remote account only.
+
 ### 29/11/2026
 
 - **Change**: the plugin's technical id becomes `voiceengine` (no "_", a Jeedom Market rule). Profiles, commands and
