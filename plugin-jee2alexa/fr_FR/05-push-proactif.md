@@ -24,7 +24,7 @@ Faites-la **après** avoir déployé et activé le skill ([déploiement](#déplo
 4. **Reliez à nouveau le compte** : désactivez puis réactivez le skill dans l'app Alexa. À la liaison, Alexa envoie un `AcceptGrant` contenant un code ; Jeedom l'échange contre un jeton d'accès et un **jeton de renouvellement** (stocké chiffré). Sans cette étape, le push ne peut pas s'authentifier.
 5. Cliquez **Tester le token Event Gateway** : le test doit réussir.
 
-![Configuration : push proactif](https://limad.github.io/plugins-docs/plugin-jee2alexa/images/09-configuration-push.jpg)
+![Configuration : push proactif](https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/09-configuration-push.jpg)
 
 La fenêtre **Santé** (diagnostic) affiche ensuite *Event Gateway (push proactif)* en **OK** au lieu de *Non configuré*.
 

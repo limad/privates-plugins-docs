@@ -7,7 +7,7 @@ Tout se fait depuis la tuile **Déployer Skill SmartHome**, dans l'ordre affich�
 
 La fenêtre commence par un bloc **Prérequis** qui reprend l'état réel de votre installation.
 
-![Fenêtre de déploiement : prérequis et état actuel](https://limad.github.io/plugins-docs/plugin-jee2alexa/images/02-modale-deploiement-etat.jpg)
+![Fenêtre de déploiement : prérequis et état actuel](https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/02-modale-deploiement-etat.jpg)
 
 | Ligne | Ce qu'elle vérifie |
 |---|---|
@@ -48,7 +48,7 @@ L'opération est **idempotente** : relancez-la sans risque après une mise à jo
 
 Cliquez **Créer / Mettre à jour le skill**.
 
-![Fenêtre de déploiement : étapes 2 et 3](https://limad.github.io/plugins-docs/plugin-jee2alexa/images/03-modale-deploiement-etapes.jpg)
+![Fenêtre de déploiement : étapes 2 et 3](https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/03-modale-deploiement-etapes.jpg)
 
 | Étape affichée | Ce qui se passe |
 |---|---|
@@ -87,7 +87,7 @@ Essayez ensuite : « Alexa, allume la lumière du salon ».
 
 La tuile **Santé** donne l'état de la configuration, puis **Lancer un diagnostic** teste réellement la chaîne.
 
-![Fenêtre Santé après diagnostic](https://limad.github.io/plugins-docs/plugin-jee2alexa/images/07-sante-diagnostic.jpg)
+![Fenêtre Santé après diagnostic](https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/07-sante-diagnostic.jpg)
 
 | Test | Signification |
 |---|---|

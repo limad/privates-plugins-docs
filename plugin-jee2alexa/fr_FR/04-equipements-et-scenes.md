@@ -4,7 +4,7 @@ Le plugin n'expose **que ce que vous cochez**. Ouvrez la tuile **Équipements Sm
 
 ## Choisir les équipements
 
-![Liste des équipements, par pièce](https://limad.github.io/plugins-docs/plugin-jee2alexa/images/04-equipements-liste.jpg)
+![Liste des équipements, par pièce](https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/04-equipements-liste.jpg)
 
 La fenêtre liste tous vos équipements Jeedom **groupés par pièce** (le compteur `0 / 21` indique combien sont cochés sur combien).
 
@@ -24,7 +24,7 @@ Les équipements des **plugins Alexa** (`alexaapi`, `alexaapiv2`, `alexaamazonmu
 
 ### « Non pris en charge »
 
-![Équipements sans type générique](https://limad.github.io/plugins-docs/plugin-jee2alexa/images/05-equipements-sans-piece.jpg)
+![Équipements sans type générique](https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/05-equipements-sans-piece.jpg)
 
 L'étiquette **Non pris en charge** apparaît quand **aucune commande** de l'équipement n'a un **type générique** reconnu par le plugin (liste ci-dessous). La case est alors inutilisable : l'équipement n'aurait aucune capacité à annoncer à Alexa.
 
@@ -125,7 +125,7 @@ La catégorie **change l'icône et le regroupement** dans l'app Alexa, **pas les
 
 ## Scènes
 
-![Ajout d'une scène](https://limad.github.io/plugins-docs/plugin-jee2alexa/images/06-scenes-ajout.jpg)
+![Ajout d'une scène](https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/06-scenes-ajout.jpg)
 
 Une **scène** est exposée à Alexa comme un appareil activable : « Alexa, lance *la scène* ». Deux types, au choix dans la liste à droite du nom :
 
