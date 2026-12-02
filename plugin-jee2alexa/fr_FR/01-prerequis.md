@@ -83,7 +83,7 @@ Voir [Équipements et scènes](#équipements-et-scènes) pour la liste des types
 | Jeedom | ≥ 4.4 |
 | SDK AWS pour PHP | Installé automatiquement par Composer à l'installation/mise à jour du plugin (dossier `vendor/`, environ 55 Mo) |
 | Droits fichiers | Les fichiers du plugin appartiennent à `www-data` (utilisateur du serveur web) |
-| AWS CLI / Python sur la box | **Non requis** : la connexion AWS est implémentée en PHP natif |
+| AWS CLI / Python sur la box | **Non requis** : la connexion AWS est faite en PHP par le plugin |
 
 ## Liste de contrôle
 

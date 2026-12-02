@@ -12,7 +12,7 @@ Changelog jee2alexa
 
 ### 07/11/2026
 
-*   **Nouveautés** : une consigne de thermostat hors de la plage de l'appareil est refusée par Alexa (« je peux uniquement régler la température entre 7 et 30 ») au lieu d'être envoyée ; test de bout en bout depuis AWS dans la fenêtre Santé ; état des dépendances et bouton « Relancer » natifs de Jeedom ; bouton « Révoquer la liaison Alexa » dans la configuration
+*   **Nouveautés** : une consigne de thermostat hors de la plage de l'appareil est refusée par Alexa (« je peux uniquement régler la température entre 7 et 30 ») au lieu d'être envoyée ; test de bout en bout depuis AWS dans la fenêtre Santé ; état des dépendances et bouton « Relancer » de Jeedom ; bouton « Révoquer la liaison Alexa » dans la configuration
 
 ### 05/11/2026 et 06/11/2026 — audit complet du plugin
 
