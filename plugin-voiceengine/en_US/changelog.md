@@ -9,6 +9,15 @@ pluginId: voiceengine
 
 ## Version in development
 
+### 02/12/2026
+
+- **Fix**: a long streamed voice from ai_proxy (or another OpenAI-compatible server) shows its real length: a phone
+  or a speaker could display a few seconds for a 24 s answer.
+- **Improvement**: on the profile page, Groq and OpenRouter say a key is required ("None" in red instead of "not
+  needed").
+- **Fixes**: daily limit reached during a streamed voice: the error is no longer recorded twice; rephrasing with AI
+  refuses an abnormally long answer.
+
 ### 01/12/2026
 
 - **Fixes**: two players opening the same streamed voice at once no longer make it (and count it) twice; choosing the
