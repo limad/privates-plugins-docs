@@ -45,7 +45,7 @@ pluginId: limad44
 		<span class="plugin-card__id">jee2alexa</span>
 	</div>
 	</a>
-	<p class="plugin-card__desc">Skill Alexa Smart Home natif sur votre propre compte AWS : pilotez à la voix lumières, prises, volets, thermostats, capteurs et scènes Jeedom, sans abonnement.</p>
+	<p class="plugin-card__desc">Skill Alexa Smart Home sur votre propre compte AWS : pilotez à la voix lumières, prises, volets, thermostats, capteurs et scènes Jeedom, sans abonnement.</p>
 	<div class="plugin-card__links">
 	<a href="{{site.baseurl}}/plugin-jee2alexa/{{page.lang}}">Documentation</a>
 	<a href="{{site.baseurl}}/plugin-jee2alexa/{{page.lang}}/changelog">Changelog</a>
