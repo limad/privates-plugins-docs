@@ -9,6 +9,15 @@ pluginId: voiceengine
 
 ## Version en cours de développement
 
+### 02/12/2026
+
+- **Correction** : une longue voix au fil de l'eau d'ai_proxy (ou d'un autre serveur compatible OpenAI) annonce sa
+  vraie durée : un téléphone ou une enceinte pouvait afficher quelques secondes pour une réponse de 24 s.
+- **Amélioration** : sur la page du profil, Groq et OpenRouter signalent qu'une clé est obligatoire (« Aucune » en
+  rouge au lieu de « pas nécessaire »).
+- **Corrections** : plafond du jour atteint pendant une voix au fil de l'eau : l'erreur n'est plus notée deux fois ;
+  la reformulation avec l'IA refuse une réponse anormalement longue.
+
 ### 01/12/2026
 
 - **Corrections** : deux lecteurs qui ouvrent en même temps la même voix au fil de l'eau ne la font plus fabriquer (et
