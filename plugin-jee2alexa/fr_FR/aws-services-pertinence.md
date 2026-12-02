@@ -83,7 +83,7 @@ Aucune pertinence.
 
 **Services** : AWS Organizations, CloudWatch, AWS Auto Scaling, CloudFormation, AWS Config, Service Catalog, Systems Manager, Trusted Advisor, Control Tower, AWS Well-Architected Tool, Amazon Q Developer in chat applications, Launch Wizard, AWS Compute Optimizer, Resource Groups & Tag Editor, Amazon Grafana, Amazon Prometheus, AWS Resilience Hub, Incident Manager, AWS pour SAP, AWS Telco Network Builder, AWS Health Dashboard, AWS Proton, Durabilité AWS, AWS User Notifications, AWS Partner Central, CloudTrail, AWS License Manager, AWS Resource Explorer, Service Quotas
 
-CloudWatch permet de centraliser des métriques Jeedom (température, consommation, uptime) avec dashboards et alarmes — c'est aussi le service que ce plugin utilise déjà indirectement via `AWSLambdaBasicExecutionRole` pour les logs du Lambda (voir [configuration-aws.md](configuration-aws.html)). Amazon Grafana peut afficher ces mêmes données de façon plus poussée que les graphiques natifs Jeedom. AWS User Notifications est utile pour surveiller votre propre facturation AWS si vous multipliez les services. Le reste (Organizations, Auto Scaling, CloudFormation, Config, Control Tower...) vise la gestion d'infrastructures d'entreprise à grande échelle.
+CloudWatch permet de centraliser des métriques Jeedom (température, consommation, uptime) avec dashboards et alarmes — c'est aussi le service que ce plugin utilise déjà indirectement via `AWSLambdaBasicExecutionRole` pour les logs du Lambda (voir [configuration-aws.md](configuration-aws.html)). Amazon Grafana peut afficher ces mêmes données de façon plus poussée que les graphiques Jeedom. AWS User Notifications est utile pour surveiller votre propre facturation AWS si vous multipliez les services. Le reste (Organizations, Auto Scaling, CloudFormation, Config, Control Tower...) vise la gestion d'infrastructures d'entreprise à grande échelle.
 
 ## Services multimédias
 
@@ -101,7 +101,7 @@ Amazon Rekognition est le plus directement utile, couplé aux caméras Jeedom po
 
 **Services** : Athena, Amazon Redshift, CloudSearch, Amazon OpenSearch Service, Kinesis, QuickSight, AWS Data Exchange, AWS Lake Formation, MSK, AWS Glue DataBrew, Amazon FinSpace, Managed Apache Flink, EMR, AWS Clean Rooms, Amazon SageMaker (DataZone), AWS Entity Resolution, AWS Glue, Amazon Data Firehose, Amazon DataZone, Amazon Quick
 
-QuickSight permet de créer des dashboards de visualisation plus poussés que les graphiques natifs Jeedom, à partir de données exportées vers S3/Timestream. Kinesis (Data Streams/Firehose) peut ingérer en flux continu des données de capteurs. Le reste (Redshift, EMR, Glue, Lake Formation...) cible du traitement de données à grande échelle, sans rapport avec le volume généré par une installation domotique.
+QuickSight permet de créer des dashboards de visualisation plus poussés que les graphiques Jeedom, à partir de données exportées vers S3/Timestream. Kinesis (Data Streams/Firehose) peut ingérer en flux continu des données de capteurs. Le reste (Redshift, EMR, Glue, Lake Formation...) cible du traitement de données à grande échelle, sans rapport avec le volume généré par une installation domotique.
 
 ## Sécurité, identité et conformité
 

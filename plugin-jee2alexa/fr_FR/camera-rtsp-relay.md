@@ -30,7 +30,7 @@ le format d'entrée.
 Des outils comme [go2rtc](https://github.com/AlexxIT/go2rtc) ou
 [MediaMTX](https://github.com/bluenviron/mediamtx) remplissent exactement ce rôle :
 
-1. **Ingestion** : ils se connectent à la caméra dans son protocole natif (RTSP privé,
+1. **Ingestion** : ils se connectent à la caméra dans son protocole (RTSP privé,
    MJPEG, HTTP snapshot via FFmpeg en entrée, ONVIF...).
 2. **Republication** : ils réexposent le flux en RTSP(S) sur un port dédié, avec ou
    sans transcodage (H264/AAC — codecs déclarés par `shp_capCameraStream()`).
