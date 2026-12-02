@@ -2,7 +2,7 @@
 
 `jee2alexa` expose vos équipements Jeedom à Alexa **comme n'importe quel appareil connecté** : « Alexa, allume la lumière du salon », « Alexa, mets le chauffage à 20 degrés », « Alexa, ferme la porte du garage ». Pas de nom de skill à prononcer, pas d'invocation : les appareils apparaissent dans l'app Alexa, peuvent être placés dans des groupes et des routines, et répondent à la voix sur tous vos Echo.
 
-![Écran d'accueil du plugin](https://limad.github.io/plugins-docs/plugin-jee2alexa/images/01-accueil-plugin.jpg)
+![Écran d'accueil du plugin](https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/01-accueil-plugin.jpg)
 
 ## Ce que le plugin fait pour vous
 

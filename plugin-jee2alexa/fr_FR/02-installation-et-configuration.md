@@ -6,7 +6,7 @@
 2. À l'installation, le plugin télécharge lui-même le **SDK AWS pour PHP** (Composer, dossier `vendor/`). Si cette étape échoue, un message Jeedom le signale et les fonctions AWS restent indisponibles ; le reste du plugin (proxy Smart Home, OAuth) fonctionne.
 3. Activez le plugin. L'écran d'accueil propose six tuiles : **Configuration**, **Santé**, **Équipements SmartHome**, **Scènes SmartHome**, **Déployer Skill SmartHome**, **Documentation**.
 
-![Écran d'accueil du plugin](https://limad.github.io/plugins-docs/plugin-jee2alexa/images/01-accueil-plugin.jpg)
+![Écran d'accueil du plugin](https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/01-accueil-plugin.jpg)
 
 > Le plugin remplace l'ancien plugin `alexa_sh_skill` : à la mise à jour, ses réglages sont migrés (aucune ancienne valeur n'est supprimée).
 
@@ -22,7 +22,7 @@
 
 Ouvrez **Plugins > Gestion des plugins > Jee2Alexa**. Le bloc **Configuration** contient deux parties : *Compte AWS* et *Push proactif*.
 
-![Page de configuration du plugin, compte AWS](https://limad.github.io/plugins-docs/plugin-jee2alexa/images/08-configuration-aws.jpg)
+![Page de configuration du plugin, compte AWS](https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/08-configuration-aws.jpg)
 
 ### Compte AWS (déploiement de la Lambda)
 
@@ -59,7 +59,7 @@ Un utilisateur IAM dédié avec une clé d'accès permanente, limité à la fonc
 
 Voir [Push proactif](#push-proactif-états-à-jour-sonnette) : à configurer **après** le déploiement du skill.
 
-![Configuration : push proactif et fonctionnalités](https://limad.github.io/plugins-docs/plugin-jee2alexa/images/09-configuration-push.jpg)
+![Configuration : push proactif et fonctionnalités](https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/09-configuration-push.jpg)
 
 ## 5. Logs et surveillance
 

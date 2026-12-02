@@ -1,7 +1,7 @@
 Changelog jee2alexa
 -------------------
 
-<a href="https://limad.github.io/plugins-docs/plugin-jee2alexa"><img src="https://limad.github.io/plugins-docs/plugin-jee2alexa/images/jee2alexa_icon.png" alt="jee2alexa icon" width="150px"></a>
+<a href="https://limad.github.io/privates-plugins-docs/plugin-jee2alexa"><img src="https://limad.github.io/privates-plugins-docs/plugin-jee2alexa/images/jee2alexa_icon.png" alt="jee2alexa icon" width="150px"></a>
 
 ## Version en cours de développement
 
