@@ -52,7 +52,7 @@ equipment "API key" field). Keys never leave the box.
 | Last transcript | Text of the last listening. |
 | Last call duration, Last error | Monitoring ("Last error" is empty when all is well). |
 
-Voice commands only exist when "This profile speaks" is checked, listening commands when "This profile transcribes" is.
+Voice commands only exist when "This profile speaks" is checked, listening commands when "This profile transcribes" is (a command used by a scenario, a view or a design is kept).
 
 ## "Say" output
 
@@ -115,7 +115,9 @@ configuration).
 - **Daily cap**: maximum number of characters per day and per profile (paid providers bill per character). Beyond it,
   the profile refuses to speak until the next day.
 - **Fallback profile**: used if the provider fails (network, quota, cap). Example: ElevenLabs with Google Translate as
-  a fallback.
+  a fallback. The info commands of the requested profile (last file, last URL, last transcript) then follow the
+  fallback's sound or text; its "Last error" keeps the failure.
+- **Length**: 5,000 characters at most per text; beyond that, the end is cut (noted in the log).
 
 ## Cache
 
