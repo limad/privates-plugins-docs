@@ -7,7 +7,7 @@ pluginId: voice_satellite
 
 # Voice Satellite changelog
 
-## 0.5.0 (2026-12-03)
+## Version in development
 
 - **Without AI Assistant**: satellites answer with Jeedom interactions, and Voice Engine listens and speaks. AI Assistant is no longer required: the daemon starts as soon as Voice Engine or AI Assistant is enabled.
 - New **Replies** setting: automatic (AI Assistant if enabled, otherwise Jeedom interactions) or Jeedom interactions only, with no LLM even when AI Assistant is installed. Measured on a virtual satellite: reply spoken less than a second after the question.
