@@ -9,7 +9,7 @@ pluginId: voice_satellite
 
 Pilote des **satellites vocaux ESPHome** directement depuis Jeedom, **sans Home Assistant**.
 
-Le satellite détecte le mot d'appel (« Okay Nabu », « Hey Jarvis »…). Jeedom reçoit ensuite le son du micro, repère la fin de la phrase, la transcrit, répond avec le plugin **AI Assistant** (interactions Jeedom d'abord, puis LLM) et fait parler le satellite.
+Le satellite détecte le mot d'appel (« Okay Nabu », « Hey Jarvis »…). Jeedom reçoit ensuite le son du micro, repère la fin de la phrase, la transcrit, répond avec le plugin **AI Assistant** (interactions Jeedom d'abord, puis LLM) ou, sans lui, avec les seules **interactions Jeedom**, et fait parler le satellite.
 
 ## Matériel compatible
 
@@ -24,8 +24,8 @@ Tout appareil qui expose un assistant vocal par l'API native ESPHome :
 
 ## Prérequis
 
-- Le plugin **AI Assistant**, avec un client MCP par défaut (il produit la réponse).
-- Pour l'écoute et la voix : le plugin **Voice Engine** (un profil de voix et un profil d'écoute), ou à défaut le **serveur vocal** d'AI Assistant.
+- Pour l'écoute et la voix : le plugin **Voice Engine** (un profil de voix et un profil d'écoute), ou à défaut le **serveur vocal** d'AI Assistant. L'un des deux est nécessaire.
+- Pour les réponses : les **interactions Jeedom** suffisent. Avec le plugin **AI Assistant** (client MCP par défaut), un LLM répond à tout ce que les interactions ne couvrent pas.
 - Les dépendances du plugin : Python ≥ 3.11 dans un environnement dédié, `aioesphomeapi`, `pysilero-vad` et `ffmpeg`. Sur Debian 11, Python 3.11 est compilé : l'installation peut alors durer longtemps.
 
 ## Ajouter un satellite
@@ -46,10 +46,11 @@ La clé est stockée chiffrée. En cas de problème, la connexion affiche la cau
 
 - **Fin de parole** : durée de silence (ms) qui termine la phrase.
 - **Écoute maximale** : durée d'écoute maximale après le mot d'appel.
+- **Réponses** : en automatique, AI Assistant s'il est actif (interactions Jeedom puis LLM, selon son client MCP), sinon les interactions Jeedom seules. **Interactions Jeedom** n'appelle jamais de LLM, même si AI Assistant est installé : réponse plus rapide et sans coût, mais seules les phrases prévues par vos interactions sont comprises.
 - **Délai de réponse** : temps laissé à AI Assistant.
 - **Relancer l'écoute après une question** : quand la réponse se termine par une question, le satellite écoute à nouveau sans mot d'appel.
 - **Message d'échec** : phrase dite quand aucune réponse n'a pu être produite.
-- **Moteur vocal**, **Profil de voix**, **Profil d'écoute** : qui transcrit et qui parle. En automatique, Voice Engine est utilisé dès qu'un profil est choisi (ici, sur un satellite, ou comme profil par défaut de Voice Engine) ; sinon, les réglages vocaux d'AI Assistant, comme avant.
+- **Moteur vocal**, **Profil de voix**, **Profil d'écoute** : qui transcrit et qui parle. En automatique, Voice Engine est utilisé dès qu'un profil est choisi (ici, sur un satellite, ou comme profil par défaut de Voice Engine) ; sinon, les réglages vocaux d'AI Assistant, comme avant. Sans AI Assistant, Voice Engine est toujours utilisé.
 - **Port audio** et **adresse de la box** : adresse à laquelle les satellites téléchargent la voix.
 - **Port de contrôle** : port local par lequel Jeedom commande le démon.
 

@@ -9,6 +9,11 @@ pluginId: voice_satellite
 
 ## 0.5.0 (2026-12-03)
 
+- **Sans AI Assistant** : les satellites répondent avec les interactions Jeedom, et Voice Engine écoute et parle. AI Assistant n'est plus obligatoire : le démon démarre dès que Voice Engine ou AI Assistant est actif.
+- Nouveau réglage **Réponses** : automatique (AI Assistant s'il est actif, sinon les interactions Jeedom) ou interactions Jeedom seules, sans LLM même si AI Assistant est installé. Mesuré sur un satellite virtuel : réponse dite moins d'une seconde après la question.
+
+## 0.5.0 (2026-12-03)
+
 - **Voix et écoute par Voice Engine** : choisissez un profil de voix et un profil d'écoute de Voice Engine, pour tous les satellites ou pour chacun (une voix par pièce). Sans profil choisi, rien ne change : les réglages vocaux d'AI Assistant restent utilisés.
 - **Correction** : après un changement de voix, une phrase déjà dite (« Pour combien de temps ? », une annonce répétée) prend tout de suite la nouvelle voix.
 - **Correction** : un profil de Voice Engine supprimé ou désactivé ne rend plus le satellite muet : le profil suivant est utilisé (celui du plugin, puis la voix par défaut).
