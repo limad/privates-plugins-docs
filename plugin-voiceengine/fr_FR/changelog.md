@@ -9,6 +9,21 @@ pluginId: voiceengine
 
 ## Version en cours de développement
 
+### 03/12/2026
+
+- **Nouveauté** : la fenêtre **Tester** compare plusieurs profils : la même phrase passe par chaque profil coché, avec
+  le temps, la taille, la qualité du son (kHz, kbit/s, durée) et un lecteur pour chacun ; l'essai simple affiche aussi
+  la qualité. Fermer la fenêtre arrête la comparaison.
+- **Amélioration** : avec 9router, une longue réponse lue au fil de l'eau commence plus vite (environ 0,6 s au lieu
+  de 1 s sur un téléphone).
+- **Correction** : avec 9router, un texte contenant « & », « < » ou « > » n'est plus refusé par la voix.
+- **Corrections** : « Désactive le sous-titrage » n'est plus effacé de l'écoute ; avec le préréglage ai_proxy ou
+  9router et une adresse saisie dans le profil, le plugin arrêté n'empêche plus d'utiliser cette adresse.
+- **Sécurité et fiabilité** : la clé OpenAI du plugin n'est jamais envoyée sans chiffrement ; un son reçu ne peut plus
+  faire lire un autre fichier de la box ; conversion d'un son bornée en durée et en taille ; voix Google bornée en
+  durée et en taille ; un serveur qui envoie autre chose que du MP3 au fil de l'eau passe par le son entier ; sortie
+  SSH : une lecture bloquée n'attend plus indéfiniment.
+
 ### 02/12/2026
 
 - **Correction** : une longue voix au fil de l'eau d'ai_proxy (ou d'un autre serveur compatible OpenAI) annonce sa

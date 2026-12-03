@@ -36,7 +36,8 @@ equipment "API key" field). Keys never leave the box.
    **From AI Assistant** tile creates the profiles that copy its settings (Voice tab): a profile that already does the
    same thing is not created again, and AI Assistant is not changed.
 3. **Test**: listen to the profile directly in the browser, and try listening with a round trip (the sentence is spoken
-   by a voice, then transcribed).
+   by a voice, then transcribed). The **Compare** section has several ticked profiles say the same sentence, one after
+   another, with the time, size and quality of each sound.
 
 ## Commands
 

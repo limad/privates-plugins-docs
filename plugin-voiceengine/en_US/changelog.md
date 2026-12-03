@@ -9,6 +9,20 @@ pluginId: voiceengine
 
 ## Version in development
 
+### 03/12/2026
+
+- **New**: the **Test** window compares several profiles: the same sentence goes through each ticked profile, with
+  the time, size, sound quality (kHz, kbit/s, length) and a player for each; the single test also shows the quality.
+  Closing the window stops the comparison.
+- **Improvement**: with 9router, a long streamed answer starts sooner (about 0.6 s instead of 1 s on a phone).
+- **Fix**: with 9router, a text containing "&", "<" or ">" is no longer refused by the voice.
+- **Fixes**: "Turn off the subtitling" is no longer erased from listening; with the ai_proxy or 9router preset and an
+  address typed in the profile, the plugin being stopped no longer prevents using that address.
+- **Security and reliability**: the plugin's OpenAI key is never sent unencrypted; a received sound can no longer
+  make the box read another file; sound conversion capped in length and size; Google voice capped in time and size;
+  a server that streams something other than MP3 goes through the whole sound; SSH output: a blocked playback no
+  longer waits forever.
+
 ### 02/12/2026
 
 - **Fix**: a long streamed voice from ai_proxy (or another OpenAI-compatible server) shows its real length: a phone
