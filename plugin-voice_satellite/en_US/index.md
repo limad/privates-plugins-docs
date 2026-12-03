@@ -9,7 +9,7 @@ pluginId: voice_satellite
 
 Drives **ESPHome voice satellites** directly from Jeedom, **without Home Assistant**.
 
-The satellite detects the wake word ("Okay Nabu", "Hey Jarvis"…). Jeedom then receives the microphone audio, detects the end of the sentence, transcribes it, answers with the **AI Assistant** plugin (Jeedom interactions first, then the LLM) and makes the satellite speak.
+The satellite detects the wake word ("Okay Nabu", "Hey Jarvis"…). Jeedom then receives the microphone audio, detects the end of the sentence, transcribes it, answers with the **AI Assistant** plugin (Jeedom interactions first, then the LLM) or, without it, with **Jeedom interactions** alone, and makes the satellite speak.
 
 ## Compatible hardware
 
@@ -24,8 +24,8 @@ Any device exposing a voice assistant through the ESPHome native API:
 
 ## Requirements
 
-- The **AI Assistant** plugin, with a default MCP client (it produces the reply).
-- For listening and speech: the **Voice Engine** plugin (a speech profile and a listening profile), or else AI Assistant's **voice server**.
+- For listening and speech: the **Voice Engine** plugin (a speech profile and a listening profile), or else AI Assistant's **voice server**. One of the two is required.
+- For replies: **Jeedom interactions** are enough. With the **AI Assistant** plugin (default MCP client), an LLM answers everything the interactions do not cover.
 - The plugin dependencies: Python ≥ 3.11 in a dedicated environment, `aioesphomeapi`, `pysilero-vad` and `ffmpeg`. On Debian 11, Python 3.11 is compiled, so the installation can take a long time.
 
 ## Adding a satellite
@@ -46,9 +46,10 @@ The key is stored encrypted. When something goes wrong, the connection shows the
 
 - **End of speech**: silence (ms) that ends the sentence.
 - **Maximum listening**: maximum listening time after the wake word.
+- **Replies**: in automatic mode, AI Assistant if enabled (Jeedom interactions then the LLM, depending on its MCP client), otherwise Jeedom interactions only. **Jeedom interactions** never calls an LLM, even with AI Assistant installed: faster and free, but only the sentences your interactions expect are understood.
 - **Reply timeout**: time given to AI Assistant.
 - **Listen again after a question**: when the reply ends with a question, the satellite listens again without the wake word.
-- **Voice engine**, **Speech profile**, **Listening profile**: who transcribes and who speaks. In automatic mode, Voice Engine is used as soon as a profile is chosen (here, on a satellite, or as Voice Engine's default profile); otherwise AI Assistant's voice settings, as before.
+- **Voice engine**, **Speech profile**, **Listening profile**: who transcribes and who speaks. In automatic mode, Voice Engine is used as soon as a profile is chosen (here, on a satellite, or as Voice Engine's default profile); otherwise AI Assistant's voice settings, as before. Without AI Assistant, Voice Engine is always used.
 - **Failure message**: sentence spoken when no reply could be produced.
 - **Audio port** and **box address**: where the satellites download the voice.
 - **Control port**: local port Jeedom uses to control the daemon.
