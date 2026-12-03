@@ -36,7 +36,8 @@ propre clé (champ « Clé API » de l'équipement). Les clés ne quittent pas l
    réglée, la tuile **Depuis AI Assistant** crée les profils qui reprennent ses réglages (onglet Vocal) : un profil qui
    fait déjà la même chose n'est pas recréé, et AI Assistant n'est pas modifié.
 3. **Tester** : écoutez le profil directement dans le navigateur, et essayez l'écoute par un aller-retour (la phrase
-   est lue par une voix, puis transcrite).
+   est lue par une voix, puis transcrite). La section **Comparer** fait dire la même phrase à plusieurs profils
+   cochés, l'un après l'autre, avec le temps, la taille et la qualité de chaque son.
 
 ## Commandes
 
