@@ -7,7 +7,7 @@ pluginId: voice_satellite
 
 # Changelog Voice Satellite
 
-## Version en cours de développement
+## 0.5.0 (2026-12-03)
 
 - **Voix et écoute par Voice Engine** : choisissez un profil de voix et un profil d'écoute de Voice Engine, pour tous les satellites ou pour chacun (une voix par pièce). Sans profil choisi, rien ne change : les réglages vocaux d'AI Assistant restent utilisés.
 - **Correction** : après un changement de voix, une phrase déjà dite (« Pour combien de temps ? », une annonce répétée) prend tout de suite la nouvelle voix.
