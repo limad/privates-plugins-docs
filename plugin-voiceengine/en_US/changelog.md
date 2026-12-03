@@ -16,6 +16,19 @@ pluginId: voiceengine
   Closing the window stops the comparison.
 - **Improvement**: with 9router, a long streamed answer starts sooner (about 0.6 s instead of 1 s on a phone).
 - **Fix**: with 9router, a text containing "&", "<" or ">" is no longer refused by the voice.
+- **Fixes (operational audit)**: in a scenario, the **Title** field of "Say" and "Play sound" is back (output
+  choice, as the documentation says); when the fallback profile speaks, the "Last URL", "Last file" and "Last
+  transcript" commands of the requested profile follow; a refused key or an unreachable server in streamed playback
+  goes to the fallback at once; output failures (Jeedom command, SSH, box speaker, AIA Voice) and an empty text show
+  in "Last error"; a deleted profile is no longer kept as default or fallback profile; a comparison ("<18 °C") is
+  no longer swallowed by the voice; the AIA Voice output is no longer lost on save when AI Assistant is disabled; the
+  "Other server" preset no longer unticks the voice.
+- **Reliability**: two simultaneous requests for the same text pay for the sound once; a cut sound (Wyoming server
+  stopped midway) or an empty one is no longer kept in the cache; a missing or busy sound card is reported and no
+  longer blocks playback on the box; SSH machine switched off: failure in 5 s; cache also purged during the day when
+  it exceeds its size; changing the voice of the default profile clears the Jeedom TTS engine cache.
+- **Health**: cache size exceeded, ssh2 extension, ai_proxy, 9Router, AI Assistant, missing required key, default or
+  fallback profile not found; "Refresh" also updates the profiles.
 - **Fixes**: "Turn off the subtitling" is no longer erased from listening; with the ai_proxy or 9router preset and an
   address typed in the profile, the plugin being stopped no longer prevents using that address.
 - **Security and reliability**: the plugin's OpenAI key is never sent unencrypted; a received sound can no longer

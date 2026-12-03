@@ -52,7 +52,7 @@ propre clé (champ « Clé API » de l'équipement). Les clés ne quittent pas l
 | Dernière transcription | Texte de la dernière écoute. |
 | Durée du dernier appel, Dernière erreur | Suivi (« Dernière erreur » est vide quand tout va bien). |
 
-Les commandes de voix n'existent que si « Ce profil parle » est coché, celles d'écoute si « Ce profil transcrit » l'est.
+Les commandes de voix n'existent que si « Ce profil parle » est coché, celles d'écoute si « Ce profil transcrit » l'est (une commande qu'un scénario, une vue ou un design utilise est gardée).
 
 ## Sortie de « Dire »
 
@@ -115,7 +115,9 @@ voix par défaut** (configuration du plugin).
 - **Plafond par jour** : nombre de caractères au plus par jour et par profil (les fournisseurs payants facturent au
   caractère). Au-delà, le profil refuse de parler jusqu'au lendemain.
 - **Profil de secours** : utilisé si le fournisseur échoue (réseau, quota, plafond). Exemple : ElevenLabs avec Google
-  Translate en secours.
+  Translate en secours. Les commandes info du profil demandé (dernier fichier, dernière URL, dernière transcription)
+  suivent alors le son ou le texte du secours ; sa « Dernière erreur » garde la panne.
+- **Longueur** : 5 000 caractères au plus par texte ; au-delà, la fin est coupée (noté dans le log).
 
 ## Cache
 

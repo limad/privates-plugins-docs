@@ -23,6 +23,20 @@ pluginId: voiceengine
   faire lire un autre fichier de la box ; conversion d'un son bornée en durée et en taille ; voix Google bornée en
   durée et en taille ; un serveur qui envoie autre chose que du MP3 au fil de l'eau passe par le son entier ; sortie
   SSH : une lecture bloquée n'attend plus indéfiniment.
+- **Corrections (audit de fonctionnement)** : dans un scénario, le champ **Titre** de « Dire » et « Lire un son »
+  réapparaît (choix de la sortie, comme le promet la documentation) ; quand le profil de secours parle, les commandes
+  « Dernière URL », « Dernier fichier » et « Dernière transcription » du profil demandé suivent ; une clé refusée ou un
+  serveur injoignable en lecture au fil de l'eau passe tout de suite au secours ; les pannes de sortie (commande
+  Jeedom, SSH, haut-parleur de la box, AIA Voix) et un texte vide apparaissent dans « Dernière erreur » ; un profil
+  supprimé n'est plus gardé comme profil par défaut ou de secours ; une comparaison (« <18 °C ») n'est plus avalée
+  par la voix ; la sortie AIA Voix n'est plus perdue à l'enregistrement quand AI Assistant est désactivé ; le
+  préréglage « Autre serveur » ne décoche plus la voix.
+- **Fiabilité** : deux demandes simultanées du même texte ne paient le son qu'une fois ; un son coupé (serveur
+  Wyoming arrêté en route) ou vide n'est plus gardé dans le cache ; une carte son absente ou occupée est signalée et
+  ne bloque plus la lecture sur la box ; machine SSH éteinte : échec en 5 s ; cache purgé aussi en journée quand il
+  dépasse sa taille ; changer la voix du profil par défaut vide le cache du moteur TTS de Jeedom.
+- **Santé** : taille du cache dépassée, extension ssh2, ai_proxy, 9Router, AI Assistant, clé obligatoire absente,
+  profil par défaut ou de secours introuvable ; « Rafraîchir » met aussi à jour les profils.
 
 ### 02/12/2026
 
