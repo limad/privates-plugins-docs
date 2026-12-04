@@ -9,6 +9,11 @@ pluginId: cliproxyapi
 
 Toutes les modifications notables apportées à ce projet sont documentées dans ce fichier.
 
+## [Non publié] - 2026-12-04
+
+### Ajouté
+- **Assistant IA** : avec le plugin **MCP Server**, un assistant IA peut consulter l'état du service et des comptes (statut, motif d'erreur, prochain essai, quotas si connus, tokens consommés), en lecture seule. Aucune clé ni aucun jeton n'est transmis ; voir la section « Assistant IA » de la documentation.
+
 ## [1.1.0] - 2026-09-30
 
 ### Ajouté

@@ -9,6 +9,11 @@ pluginId: f2ban
 
 # Changelog — f2ban
 
+## 2026-12-04
+
+- **Security**: the *Banip* command refuses to ban the loopback, an address of the Jeedom box or, in SSH mode, the monitored host itself (which would cut Jeedom's access)
+- AI assistant: with the **MCP Server** plugin, an AI assistant can read the jails, the banned IPs (with their country when known) and the per-country counters, from the last collected values (no SSH connection). Banning / unbanning stay the *Banip* / *Unbanip* commands. No SSH credential or host is sent; see the "AI assistant" section of the documentation
+
 ## 2026-11-16
 
 - Lighter plugin icon, so Jeedom's Plugins menu shows up faster (same look).
