@@ -109,3 +109,13 @@ L'équipement principal **Service** expose les commandes suivantes :
   Vérifiez dans la configuration que le port choisi n'est pas déjà utilisé par un autre service et consultez le log `cliproxyapi` en niveau *Debug*.
 - **Rollback vers la version précédente :**
   Lors de chaque mise à jour du binaire via le script de dépendances, l'ancienne version est conservée sous `resources/bin/cli-proxy-api.bak`. En cas de régression de l'éditeur, un bouton dans la configuration permet de rétablir instantanément la version antérieure.
+
+---
+
+## 8. Assistant IA (plugin MCP Server)
+
+Si le plugin **MCP Server** (`mcp_jeedom`) est installé et actif, CLIProxyAPI lui fournit automatiquement un outil en lecture seule, sans configuration : un assistant IA connecté à Jeedom peut alors répondre à « le proxy tourne-t-il ? » ou « quel compte est en erreur ? ».
+
+- `ext__cliproxyapi__get_status` : état du service (démarré ou arrêté, version, nombre de modèles, tokens consommés) et, pour chaque compte connecté : fournisseur, statut (ok, indisponible, désactivé…), motif d'erreur, prochain essai, dernier rafraîchissement, quotas restants quand CLIProxyAPI les publie, tokens consommés. Filtre possible sur un fournisseur. Comptes en erreur en tête.
+
+L'outil lit l'état du processus, la liste des comptes de la Management API locale (127.0.0.1) et les commandes du plugin : aucune requête n'est envoyée aux fournisseurs d'IA, et rien n'est modifié (ni démarrage, ni arrêt, ni test de modèle). **Aucune clé n'est transmise** : ni clé cliente, ni secret de la Management API, ni jeton OAuth. Les emails de compte sont masqués (`l***@gmail.com#a1b2` : le suffixe distingue deux comptes du même domaine). Les données renvoyées sont transmises au service d'IA que vous avez connecté à MCP Server.

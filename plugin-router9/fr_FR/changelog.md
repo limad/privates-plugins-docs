@@ -7,6 +7,10 @@ pluginId: router9
 
 # Changelog
 
+## 2026-12-04
+
+- **Assistant IA** : avec le plugin **MCP Server**, un assistant IA peut consulter l'état des comptes 9Router (erreurs, test, quota restant, dernière utilisation) et l'usage par période (requêtes, tokens, coût par fournisseur, modèle et compte), en lecture seule. Aucune clé ni aucun jeton n'est transmis ; voir la section « Assistant IA » de la documentation
+
 ## 2026-11-16
 
 - Icône du plugin allégée, le menu Plugins de Jeedom s'affiche plus vite (rendu identique).

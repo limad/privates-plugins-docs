@@ -50,6 +50,15 @@ Le panel affiche en temps réel les dernières requêtes passant par 9Router (he
 
 - Les commandes *Reset stats*, *Toggle* et *Choix du modèle* ne déclenchent pas encore d'action côté 9Router.
 
+# Assistant IA (plugin MCP Server)
+
+Si le plugin **MCP Server** (`mcp_jeedom`) est installé et actif, router9 lui fournit automatiquement deux outils en lecture seule, sans configuration : un assistant IA connecté à Jeedom peut alors répondre à « quel compte 9Router est en erreur ? », « combien me reste-t-il de quota sur Antigravity ? » ou « quel usage aujourd'hui / ce mois-ci ? ».
+
+- `ext__router9__get_accounts` : état du service 9Router (joignable, version, mise à jour disponible) et, pour chaque compte ou fournisseur : type (OAuth ou clé API), actif, état du dernier test, dernière erreur et son heure, dernière utilisation, modèles bloqués temporairement, plan et quota restant (dernière valeur relevée par le plugin), id de l'équipement Jeedom. Filtre possible sur un fournisseur. Comptes en erreur en tête.
+- `ext__router9__get_usage` : usage sur une période (aujourd'hui, 24 h, 7, 30 ou 60 jours, tout) : requêtes, tokens d'entrée, de sortie et en cache, coût estimé par 9Router (en $), répartis par fournisseur, par modèle et par compte.
+
+Ces outils lisent uniquement l'API locale de 9Router et les commandes du plugin : aucune requête n'est envoyée aux fournisseurs d'IA, et aucun outil ne modifie quoi que ce soit (pas d'activation/désactivation de compte). **Aucune clé n'est transmise** : ni la clé API ni le mot de passe du plugin, ni cookie, jeton, clé des comptes 9Router, identifiant de connexion ou URL. Les emails de compte sont masqués (`l***@gmail.com#a1b2` : le suffixe distingue deux comptes du même domaine). Les données renvoyées (noms de compte masqués, usage) sont transmises au service d'IA que vous avez connecté à MCP Server.
+
 # FAQ
 
 **Aucune donnée ne remonte ?** Vérifiez l'URL, le mot de passe/la clé API, puis le log `router9`.

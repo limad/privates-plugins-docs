@@ -92,6 +92,16 @@ Each device also has a binary info command **Online**: it is 1 when fail2ban ans
 
 In addition to these commands, on each refresh, if a new IP is banned, the plugin geolocates the IP address and creates a new command per country of origin containing the number of distinct visits (per IP address) (public IP addresses only).
 
+# AI assistant (MCP Server plugin)
+
+If the **MCP Server** plugin (`mcp_jeedom`) is installed and enabled, f2ban automatically provides it with read-only tools, with no configuration: an AI assistant connected to Jeedom can then answer "which IPs are banned, and where do the attacks come from?".
+
+- `ext__f2ban__get_jails`: devices and jails (online, failures, IPs banned currently / in total / today, ban time, last banned IP), with the ids of the jail's *Status*, *Banip* and *Unbanip* commands;
+- `ext__f2ban__get_banned_ips`: IPs banned currently or today, with their jails and their country when already known, filterable by jail and by country;
+- `ext__f2ban__get_countries`: today's counters per country and the number of IPs waiting for geolocation.
+
+These tools read the last values collected by the plugin: they connect neither to fail2ban (SSH) nor to ip-api.com. Banning and unbanning go through the *Banip* / *Unbanip* commands, which MCP Server can already run (administrator tokens only). No SSH host, user, password or key is sent.
+
 # Changelog
 
 [See the changelog](./changelog)
