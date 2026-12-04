@@ -11,6 +11,10 @@ pluginId: voiceengine
 
 ### 03/12/2026
 
+- **Nouveauté** : fournisseur **Microsoft Edge**, gratuit et sans compte : les voix naturelles de Microsoft (Denise,
+  Henri, Vivienne, Rémy…) sans installer 9router. Un long texte commence à être lu avant d'être entièrement prêt.
+- **Nouveauté** : fournisseur **Microsoft Azure Speech**, le service officiel de Microsoft (offre gratuite) : mêmes
+  voix, styles de voix (joyeux, triste, chuchoté…), voix et écoute.
 - **Nouveauté** : la fenêtre **Tester** compare plusieurs profils : la même phrase passe par chaque profil coché, avec
   le temps, la taille, la qualité du son (kHz, kbit/s, durée) et un lecteur pour chacun ; l'essai simple affiche aussi
   la qualité. Fermer la fenêtre arrête la comparaison.

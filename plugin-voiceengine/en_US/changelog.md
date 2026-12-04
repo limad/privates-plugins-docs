@@ -11,6 +11,10 @@ pluginId: voiceengine
 
 ### 03/12/2026
 
+- **New**: **Microsoft Edge** provider, free and with no account: Microsoft's natural voices (Ava, Andrew, Denise,
+  Henri…) without installing 9router. A long text starts playing before it is entirely ready.
+- **New**: **Microsoft Azure Speech** provider, Microsoft's official service (free tier): the same voices, voice styles
+  (cheerful, sad, whispering…), speech and listening.
 - **New**: the **Test** window compares several profiles: the same sentence goes through each ticked profile, with
   the time, size, sound quality (kHz, kbit/s, length) and a player for each; the single test also shows the quality.
   Closing the window stops the comparison.
