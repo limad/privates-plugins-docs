@@ -22,6 +22,8 @@ evening, a fast voice for alerts, a Voxtral listening profile…) and use them i
 | **Gemini** | yes | yes | yes | 30 preset voices, free style ("warm", "whispered"…). Listening with Gemini models (`gemini-3.5-flash-lite` by default). Without a style, the voice is streamed (first sound in under a second). |
 | **Cartesia (Sonic)** | yes | — | yes | The lowest latency. French voices (including Canadian, Belgian and African accents). "Clone" button. |
 | **Google Translate** | yes | — | no | Free, no account, average quality. Handy as a fallback. |
+| **Microsoft Edge** | yes | — | no | Free, no account: Microsoft's natural voices (Ava, Andrew, Denise, Henri…), through Bing Translator's read-aloud service (unofficial service, like Google Translate). Style field: speed (`+20%`, `-10%`). A long text is sent in pieces: the first one plays while the next ones arrive. |
+| **Microsoft Azure Speech** | yes | yes | yes | Microsoft's official service, same voices as Edge (and their styles: `cheerful`, `sad`, `whispering`… depending on the voice). Create a **Speech** resource on portal.azure.com (free F0 tier: 500,000 speech characters and 5 h of listening per month), then enter its key and **region** (e.g. `westeurope`) in the plugin configuration. Streamed speech; listening up to one minute per message. |
 | **Wyoming** | yes | yes | no | Voice server on your network, the one Home Assistant uses: Piper for speech (port 10200), Whisper for listening (port 10300). Nothing leaves the house. "Load voices" lists the voices installed on the server. |
 
 Keys are entered **once** in the plugin configuration (one per provider). A profile can have its own key (the

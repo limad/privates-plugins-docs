@@ -22,6 +22,8 @@ Chaque équipement est un **profil** : un fournisseur, un modèle et une voix. V
 | **Gemini** | oui | oui | oui | 30 voix prédéfinies, style libre (« chaleureux », « chuchoté »…). Écoute par les modèles Gemini (`gemini-3.5-flash-lite` par défaut). Sans style, la voix arrive au fil de l'eau (premier son en moins d'une seconde). |
 | **Cartesia (Sonic)** | oui | — | oui | La latence la plus basse. Voix françaises (dont accents canadien, belge, africain). Bouton « Cloner ». |
 | **Google Translate** | oui | — | non | Gratuit, sans compte, qualité moyenne. Pratique en secours. |
+| **Microsoft Edge** | oui | — | non | Gratuit, sans compte : les voix naturelles de Microsoft (Denise, Henri, Vivienne, Rémy…), par le service de lecture de Bing Traducteur (service non officiel, comme Google Translate). Champ Style : vitesse (`+20%`, `-10%`). Un long texte est envoyé par morceaux : le premier est lu pendant que les suivants arrivent. |
+| **Microsoft Azure Speech** | oui | oui | oui | Service officiel de Microsoft, mêmes voix qu'Edge (et leurs styles : `cheerful`, `sad`, `whispering`… selon la voix). Créez une ressource **Speech** sur portal.azure.com (offre gratuite F0 : 500 000 caractères de voix et 5 h d'écoute par mois), puis saisissez sa clé et sa **région** (ex. `francecentral`) dans la configuration du plugin. Voix au fil de l'eau ; écoute d'une minute au plus par message. |
 | **Wyoming** | oui | oui | non | Serveur vocal de votre réseau, celui de Home Assistant : Piper pour la voix (port 10200), Whisper pour l'écoute (port 10300). Rien ne sort de la maison. « Charger les voix » liste les voix installées sur le serveur. |
 
 Les clés se saisissent **une fois** dans la configuration du plugin (une par fournisseur). Un profil peut avoir sa
